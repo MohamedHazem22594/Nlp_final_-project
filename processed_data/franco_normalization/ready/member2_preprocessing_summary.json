@@ -1,0 +1,18 @@
+{
+    "train_samples": 8562,
+    "test_samples": 76,
+    "missing_train": 0,
+    "missing_test": 0,
+    "duplicate_train": 0,
+    "duplicate_test": 0,
+    "franco_normalization_changed_samples": 517,
+    "normalization_conflicts": 20,
+    "normalization_method": "Repeated character reduction",
+    "notes": [
+        "Original Franco text was preserved.",
+        "Normalized text was stored separately.",
+        "Train and test remained separate.",
+        "Normalization conflicts were reviewed, not deleted.",
+        "English word detection used a small exploratory dictionary."
+    ]
+}

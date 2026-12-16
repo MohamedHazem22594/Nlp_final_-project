@@ -1,0 +1,82 @@
+{
+  "language_id": {
+    "rows_before": 29810,
+    "rows_after": 29807,
+    "missing_tokens_before": 2,
+    "missing_labels_before": 0,
+    "invalid_rows_removed": 3,
+    "exact_duplicate_rows_detected_not_removed": 2746,
+    "label_distribution": {
+      "English": 16562,
+      "Arabic": 7532,
+      "Other": 5713
+    },
+    "note": "Repeated token rows were retained because they may be valid occurrences."
+  },
+  "sentiment/astd_egyptian_sentiment_clean.csv": {
+    "rows_before": 3315,
+    "rows_after": 3315,
+    "rows_missing_required_fields_removed": 0,
+    "duplicate_text_label_pairs_removed": 0,
+    "missing_domain_filled_as_Unknown": 0,
+    "label_distribution": {
+      "negative": 1684,
+      "neutral": 832,
+      "positive": 799
+    },
+    "note": "Each source split is processed separately; train and test are not mixed."
+  },
+  "sentiment/franco_egyptian_synthetic_clean.csv": {
+    "rows_before": 666,
+    "rows_after": 666,
+    "rows_missing_required_fields_removed": 0,
+    "duplicate_text_label_pairs_removed": 0,
+    "missing_domain_filled_as_Unknown": 147,
+    "label_distribution": {
+      "neutral": 288,
+      "positive": 189,
+      "negative": 189
+    },
+    "note": "Each source split is processed separately; train and test are not mixed."
+  },
+  "sentiment/SESA-CSD_Train_clean.csv": {
+    "rows_before": 800,
+    "rows_after": 800,
+    "rows_missing_required_fields_removed": 0,
+    "duplicate_text_label_pairs_removed": 0,
+    "missing_domain_filled_as_Unknown": 0,
+    "label_distribution": {
+      "Neutral": 357,
+      "Negative": 229,
+      "Positive": 214
+    },
+    "note": "Each source split is processed separately; train and test are not mixed."
+  },
+  "sentiment/SESA-CSD_Test_clean.csv": {
+    "rows_before": 200,
+    "rows_after": 200,
+    "rows_missing_required_fields_removed": 0,
+    "duplicate_text_label_pairs_removed": 0,
+    "missing_domain_filled_as_Unknown": 0,
+    "label_distribution": {
+      "Neutral": 99,
+      "Positive": 54,
+      "Negative": 47
+    },
+    "note": "Each source split is processed separately; train and test are not mixed."
+  },
+  "franco_normalization/train.tsv": {
+    "rows_before": 8562,
+    "rows_after": 8562,
+    "missing_pairs_removed": 0,
+    "duplicate_pairs_removed": 0,
+    "note": "Train and test remain separate. This step only cleans whitespace."
+  },
+  "franco_normalization/test.tsv": {
+    "rows_before": 76,
+    "rows_after": 76,
+    "missing_pairs_removed": 0,
+    "duplicate_pairs_removed": 0,
+    "note": "Train and test remain separate. This step only cleans whitespace."
+  }
+}
